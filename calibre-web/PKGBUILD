@@ -5,7 +5,7 @@
 
 pkgname=calibre-web
 pkgver=0.6.28
-pkgrel=1
+pkgrel=2
 pkgdesc="Web app for browsing, reading and downloading eBooks stored in a Calibre database"
 arch=('x86_64' 'armv7h' 'aarch64')
 url="https://github.com/janeczku/calibre-web"
@@ -24,12 +24,14 @@ depends=(
   'python-flask-httpauth'
   'python-flask-limiter'
   'python-flask-principal'
+  'python-flask-themes2'
   'python-flask-wtf'
   'python-iso639'
   'python-lxml'
   'python-magic'
   'python-netifaces-plus'
   'python-nh3'
+  'python-psutil'
   'python-pycountry'
   'python-pypdf'
   'python-pytz'
