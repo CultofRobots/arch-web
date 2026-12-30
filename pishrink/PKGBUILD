@@ -4,7 +4,7 @@
 
 pkgname=pishrink
 _pkgname=PiShrink
-pkgver=26.03.16
+pkgver=26.12.18
 pkgrel=1
 pkgdesc="Make your pi images smaller!"
 conflicts=("pishrink-git")
@@ -23,7 +23,7 @@ license=('MIT')
 arch=('x86_64' 'armv7h' 'aarch64')
 url="https://github.com/Drewsif/PiShrink"
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/Drewsif/${pkgname}/archive/v${pkgver}.tar.gz")
-sha256sums=('4b7bbba88b26cd88fab8765b79013ed323a1b09132fb31f95759182a8081ec50')
+sha256sums=('6657d46d1aa6f5e54534419fa20c5cf4f3015b824a4187e6ff9f7c03bd30f17c')
 
 package() {
     cd "$srcdir/${_pkgname}-${pkgver}"
